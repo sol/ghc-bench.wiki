@@ -1,3 +1,5 @@
+Quick pointers for auditing the `ghc-bench` Live ISO image.
+
 # Sources
 
 The ISO image is based on [`archiso`](https://wiki.archlinux.org/title/Archiso).
