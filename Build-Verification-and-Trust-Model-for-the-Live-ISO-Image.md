@@ -8,7 +8,9 @@ The ISO image is based on [`archiso`](https://wiki.archlinux.org/title/Archiso).
 
 # Build definition
 
-- workflow: https://github.com/sol/ghc-bench/blob/iso-image/.github/workflows/mkarchiso.yml
+The ISO image is built via a GitHub Actions workflow.
+
+- workflow definition: https://github.com/sol/ghc-bench/blob/iso-image/.github/workflows/mkarchiso.yml
 
 # Build output
 
