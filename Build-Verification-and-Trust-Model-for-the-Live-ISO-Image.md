@@ -16,7 +16,7 @@ The ISO image is built via a GitHub Actions workflow.
 
 - latest successful runs: https://github.com/sol/ghc-bench/actions/workflows/mkarchiso.yml?query=is%3Asuccess
 
-- verify: `sha256sum ghc-bench-live-latest-x86_64.iso` matches the calculate hash in the workflow logs
+- verify: `sha256sum ghc-bench-live-latest-x86_64.iso` matches the calculated hash in the workflow logs
 
 # Trust model
 
