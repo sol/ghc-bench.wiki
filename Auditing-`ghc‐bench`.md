@@ -1,0 +1,1 @@
+- Use `--dry-run` to see what exact actions `ghc-bench` will perform ([latest dump](/test/dry-run))
