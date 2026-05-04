@@ -1,1 +1,3 @@
 - Use `--dry-run` to see what exact actions `ghc-bench` will perform ([latest dump](/test/dry-run))
+- Look at [`src/Benchmark`](https://github.com/sol/ghc-bench/tree/main/src/Benchmark) benchmark recipes.
+- Look at [`src/Benchmark/Type.hs`](https://github.com/sol/ghc-bench/tree/main/src/Benchmark/Type.hs) to understand what benchmark recipes can and cannot do.
